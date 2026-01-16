@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="dQrcn3_rHE-uSXp6U2L-Tw" Reference="VPvsKLWiW0qnDSwvXFJLjw/7TTvu8z5R0WAOnXJZQ_j1Q" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="autoscout24.ro/lst/mercedes-benz/c-200" CVScreenId="fcb4dde4-c583-47f3-87a0-eafb89aa044a" CvElementArea="54, 15, 300, 43" CvTextArea="97, 26, 209, 15" CvTextArgument="Mercedes-Benz C 200 autoturis" CvType="Button" DesignTimeRectangle="44, 9, 320, 52" ElementType="TabPage" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;ctrl name='Mercedes-Benz C 200 autoturisme second-hand pe AutoScout24 - Goo*' role='pane' /&gt;&lt;ctrl name='Mercedes-Benz C 200 autoturisme second-hand pe AutoScout24' role='page tab' /&gt;" Guid="80facaea-e487-440b-b690-ec3923921d6a" ScopeSelectorArgument="[&quot;&lt;ctrl role='page tab' name='*&quot; + in_Marca + &quot;*' /&gt;&quot;]" SearchSteps="Selector" Version="V6" WaitForReadyArgument="None">
+      <imageRef attrName="InformativeScreenshot" originalValue="3072727cf67ef56539408f9f7007c839.png" xmlns="">0vj5DhbHNkEWJ41lV8895DA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">CheckState</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

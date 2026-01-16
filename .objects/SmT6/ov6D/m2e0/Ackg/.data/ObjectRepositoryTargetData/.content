@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="QMih56-HqUm70mXfkptj2A" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="autoscout24.ro" CVScreenId="65cdaa44-5db0-4a21-803b-86852eb51388" CvElementArea="962, 1014, 257, 52" CvTextArea="1040, 1031, 101, 22" CvTextArgument="Accept tot" CvType="Button" DesignTimeRectangle="965, 1015, 253, 49" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='Accept tot' tag='BUTTON' /&gt;" Guid="d50e9e4c-c52d-453e-a1fe-00a65d860e8c" ScopeSelectorArgument="&lt;html app='chrome.exe' title='AutoScout24 este site-ul de vânzări auto european pentru autovehicule rulate şi noi' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="beeaaa92b4ce950bb5f68dcede8651bd.png" xmlns="">0bCVkHJf2eU-2l0mNdJ6NQA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

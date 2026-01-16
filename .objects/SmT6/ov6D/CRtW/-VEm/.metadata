@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Any Word Group",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "-VEm_8hJGkC8r9nhVgTb-Q",
+  "Reference": "VPvsKLWiW0qnDSwvXFJLjw/-VEm_8hJGkC8r9nhVgTb-Q",
+  "ParentRef": "VPvsKLWiW0qnDSwvXFJLjw/CRtWUZZNyUu5WICuN3Hjqg",
+  "Created": "2026-01-13T14:42:34.7363576Z",
+  "Updated": "2026-01-13T14:42:34.7363576Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.22.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

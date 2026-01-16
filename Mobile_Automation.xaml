@@ -1,0 +1,380 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="Mobile_Automation" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:njl="clr-namespace:Newtonsoft.Json.Linq;assembly=Newtonsoft.Json" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:sd="clr-namespace:System.Drawing;assembly=System.Drawing.Common" xmlns:sd1="clr-namespace:System.Drawing;assembly=System.Drawing.Primitives" xmlns:sd2="clr-namespace:System.Data;assembly=Studio.Generated.TypedDataTable6" xmlns:sd3="clr-namespace:System.Data;assembly=System.Data.Common" xmlns:this="clr-namespace:" xmlns:u="clr-namespace:Utils_Autoturisme;assembly=Utils.Autoturisme" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <x:Members>
+    <x:Property Name="out_RaportMobilePath" Type="OutArgument(x:String)" />
+    <x:Property Name="in_Raza" Type="InArgument(x:String)" />
+    <x:Property Name="in_Zip" Type="InArgument(x:String)" />
+    <x:Property Name="in_ccMAX" Type="InArgument(x:String)" />
+    <x:Property Name="in_ccMIN" Type="InArgument(x:String)" />
+    <x:Property Name="in_PutereMax" Type="InArgument(x:String)" />
+    <x:Property Name="in_PutereMin" Type="InArgument(x:String)" />
+    <x:Property Name="in_Caroserie" Type="InArgument(x:String)" />
+    <x:Property Name="in_Varianta" Type="InArgument(x:String)" />
+    <x:Property Name="in_Tara" Type="InArgument(x:String)" />
+    <x:Property Name="in_Transmisie" Type="InArgument(x:String)" />
+    <x:Property Name="in_Combustibil" Type="InArgument(x:String)" />
+    <x:Property Name="in_KmMax" Type="InArgument(x:String)" />
+    <x:Property Name="in_KmMin" Type="InArgument(x:String)" />
+    <x:Property Name="in_AnMax" Type="InArgument(x:String)" />
+    <x:Property Name="in_AnMin" Type="InArgument(x:String)" />
+    <x:Property Name="in_PretMax" Type="InArgument(x:String)" />
+    <x:Property Name="in_PretMin" Type="InArgument(x:String)" />
+    <x:Property Name="in_Model" Type="InArgument(x:String)" />
+    <x:Property Name="in_Marca" Type="InArgument(x:String)" />
+  </x:Members>
+  <this:Mobile_Automation.in_Marca>
+    <InArgument x:TypeArguments="x:String">
+      <Literal x:TypeArguments="x:String" Value="" />
+    </InArgument>
+  </this:Mobile_Automation.in_Marca>
+  <VisualBasic.Settings>
+    <x:Null />
+  </VisualBasic.Settings>
+  <sap2010:WorkflowViewState.IdRef>Mobile_Automation_1</sap2010:WorkflowViewState.IdRef>
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>UiPath.UIAutomationNext.Enums</x:String>
+      <x:String>UiPath.UIAutomationCore.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Models</x:String>
+      <x:String>System.ComponentModel</x:String>
+      <x:String>System.Xml.Serialization</x:String>
+      <x:String>UiPath.DataTableUtilities</x:String>
+      <x:String>UiPath.Excel</x:String>
+      <x:String>UiPath.Platform.ResourceHandling</x:String>
+      <x:String>System.Security</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Activities.Mail.Enums</x:String>
+      <x:String>UiPath.Shared.Activities.Utils</x:String>
+      <x:String>UiPath.Mail</x:String>
+      <x:String>UiPath.Mail.Activities.Enums</x:String>
+      <x:String>UiPath.UIAutomationNext.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Models.CV</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities</x:String>
+      <x:String>System.Reflection</x:String>
+      <x:String>UiPath.UIAutomationNext.Models.ExtractData</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>UiPath.Platform.ObjectLibrary</x:String>
+      <x:String>UiPath.Platform.SyncObjects</x:String>
+      <x:String>UiPath.Excel.Activities</x:String>
+      <x:String>UiPath.Mail.SMTP.Activities</x:String>
+      <x:String>UiPath.Mail.Activities</x:String>
+      <x:String>UiPath.Web.Activities.JSON.Models</x:String>
+      <x:String>Newtonsoft.Json.Linq</x:String>
+      <x:String>Newtonsoft.Json</x:String>
+      <x:String>System.Dynamic</x:String>
+      <x:String>System.Collections.Specialized</x:String>
+      <x:String>UiPath.Web.Activities</x:String>
+      <x:String>System.Linq.Expressions</x:String>
+      <x:String>System.Numerics</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities.Models</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Drawing.Common</AssemblyReference>
+      <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Net.Mail</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationCore</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.EventBasedAsync</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
+      <AssemblyReference>System.Private.Xml</AssemblyReference>
+      <AssemblyReference>UiPath.Excel</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities.Design</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>System.Runtime.InteropServices</AssemblyReference>
+      <AssemblyReference>UiPath.Mail.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Mail</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext.Activities</AssemblyReference>
+      <AssemblyReference>System.Reflection.DispatchProxy</AssemblyReference>
+      <AssemblyReference>System.Reflection.TypeExtensions</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Web.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Mail.Activities.Design</AssemblyReference>
+      <AssemblyReference>Newtonsoft.Json</AssemblyReference>
+      <AssemblyReference>System.Linq.Expressions</AssemblyReference>
+      <AssemblyReference>System.Collections.Specialized</AssemblyReference>
+      <AssemblyReference>System.Collections.NonGeneric</AssemblyReference>
+      <AssemblyReference>Studio.Generated.TypedDataTable6</AssemblyReference>
+      <AssemblyReference>System.Memory.Data</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
+      <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.Private.Uri</AssemblyReference>
+      <AssemblyReference>NPOI.Core</AssemblyReference>
+      <AssemblyReference>System.Linq.Async</AssemblyReference>
+      <AssemblyReference>System.Collections</AssemblyReference>
+      <AssemblyReference>System.Data.SqlClient</AssemblyReference>
+      <AssemblyReference>Studio.Generated.TypedDataTable5</AssemblyReference>
+      <AssemblyReference>Studio.Generated.TypedDataTable2</AssemblyReference>
+      <AssemblyReference>Studio.Generated.TypedDataTable3</AssemblyReference>
+      <AssemblyReference>Studio.Generated.TypedDataTable1</AssemblyReference>
+      <AssemblyReference>Studio.Generated.TypedDataTable4</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities.Design</AssemblyReference>
+      <AssemblyReference>System.Runtime.Numerics</AssemblyReference>
+      <AssemblyReference>Utils.Autoturisme</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence DisplayName="Mobile_Automation" sap:VirtualizedContainerService.HintSize="863.6,3322.4" sap2010:WorkflowViewState.IdRef="Sequence_1">
+    <Sequence.Variables>
+      <Variable x:TypeArguments="x:String" Name="strModelId" />
+      <Variable x:TypeArguments="x:String" Name="strMarkId" />
+      <Variable x:TypeArguments="scg:Dictionary(x:String, x:String)" Name="dictTara" />
+      <Variable x:TypeArguments="scg:Dictionary(x:String, x:String)" Name="dictCaroserie" />
+      <Variable x:TypeArguments="scg:Dictionary(x:String, x:String)" Name="dictTransmisie" />
+      <Variable x:TypeArguments="scg:Dictionary(x:String, x:String)" Name="dictCombustibil" />
+      <Variable x:TypeArguments="njl:JObject" Name="jsonDatabase" />
+      <Variable x:TypeArguments="sd3:DataTable" Default="[New System.Data.DataTable]" Name="dt_OferteAuto" />
+      <Variable x:TypeArguments="x:String" Name="strJsonContent" />
+    </Sequence.Variables>
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <Sequence DisplayName="Init Data Sequence" sap:VirtualizedContainerService.HintSize="520,3299.2" sap2010:WorkflowViewState.IdRef="Sequence_2">
+      <Sequence.Variables>
+        <Variable x:TypeArguments="x:String" Name="out_FullUrl" />
+      </Sequence.Variables>
+      <sap:WorkflowViewStateService.ViewState>
+        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+        </scg:Dictionary>
+      </sap:WorkflowViewStateService.ViewState>
+      <ui:InvokeCode ContinueOnError="{x:Null}" Code="out_Fuel = New Dictionary(Of String, String)&#xA;out_Body = New Dictionary(Of String, String)&#xA;out_Trans = New Dictionary(Of String, String)&#xA;out_Country = New Dictionary(Of String, String)&#xA;&#xA;out_Fuel(&quot;Benzină&quot;) = &quot;PETROL&quot;&#xA;out_Fuel(&quot;Diesel&quot;) = &quot;DIESEL&quot;&#xA;out_Fuel(&quot;Hibrid (benzină/electric)&quot;) = &quot;HYBRID&quot;&#xA;out_Fuel(&quot;Hibrid (diesel/electric)&quot;) = &quot;HYBRID_DIESEL&quot;&#xA;out_Fuel(&quot;Electric&quot;) = &quot;ELECTRICITY&quot;&#xA;out_Fuel(&quot;Autogaz (GPL)&quot;) = &quot;LPG&quot;&#xA;out_Fuel(&quot;Gaz natural (CNG)&quot;) = &quot;CNG&quot;&#xA;out_Fuel(&quot;Hidrogen&quot;) = &quot;HYDROGENIUM&quot;&#xA;out_Fuel(&quot;Etanol (FFV, E85 etc.)&quot;) = &quot;ETHANOL&quot;&#xA;&#xA;&#xA;out_Trans(&quot;Automată&quot;) = &quot;AUTOMATIC_GEAR&quot;&#xA;out_Trans(&quot;Manuală&quot;) = &quot;MANUAL_GEAR&quot;&#xA;out_Trans(&quot;Semiautomată&quot;) = &quot;SEMIAUTOMATIC_GEAR&quot;&#xA;&#xA;&#xA;out_Body(&quot;Limuzină&quot;) = &quot;Limousine&quot;&#xA;out_Body(&quot;Break&quot;) = &quot;EstateCar&quot;&#xA;out_Body(&quot;Cabriolet/Roadster&quot;) = &quot;Cabrio&quot;&#xA;out_Body(&quot;Vehicul de teren/Pickup/SUV&quot;) = &quot;OffRoad&quot;&#xA;out_Body(&quot;Mașină sport/Coupé&quot;) = &quot;SportsCar&quot;&#xA;out_Body(&quot;Autovehicul mic&quot;) = &quot;SmallCar&quot;&#xA;out_Body(&quot;Furgonetă/Minibus&quot;) = &quot;Van&quot;&#xA;&#xA;&#xA;out_Country(&quot;Germania&quot;) = &quot;DE&quot;&#xA;out_Country(&quot;România&quot;) = &quot;RO&quot;&#xA;out_Country(&quot;Oricare&quot;) = &quot;&quot;" DisplayName="Invoke Code" sap:VirtualizedContainerService.HintSize="486.4,196.8" sap2010:WorkflowViewState.IdRef="InvokeCode_1">
+        <ui:InvokeCode.Arguments>
+          <OutArgument x:TypeArguments="scg:Dictionary(x:String, x:String)" x:Key="out_Fuel">[dictCombustibil]</OutArgument>
+          <OutArgument x:TypeArguments="scg:Dictionary(x:String, x:String)" x:Key="out_Body">[dictCaroserie]</OutArgument>
+          <OutArgument x:TypeArguments="scg:Dictionary(x:String, x:String)" x:Key="out_Trans">[dictTransmisie]</OutArgument>
+          <OutArgument x:TypeArguments="scg:Dictionary(x:String, x:String)" x:Key="out_Country">[dictTara]</OutArgument>
+        </ui:InvokeCode.Arguments>
+      </ui:InvokeCode>
+      <Assign sap:VirtualizedContainerService.HintSize="486.4,174.4" sap2010:WorkflowViewState.IdRef="Assign_3">
+        <Assign.To>
+          <OutArgument x:TypeArguments="x:String">[out_FullUrl]</OutArgument>
+        </Assign.To>
+        <Assign.Value>
+          <InArgument x:TypeArguments="x:String" xml:space="preserve">["https://www.mobile.de/ro/vehicule/c%C4%83utare.html?isSearchRequest=true&amp;sb=doc&amp;od=down&amp;s=Car&amp;vc=Car&amp;ref=dsp" +
+If(Not String.IsNullOrEmpty(in_Marca), "&amp;ms=" + in_Marca + If(String.IsNullOrEmpty(in_Model), "", If(in_Model.StartsWith("group-"), ";;", ";") + in_Model.Replace("group-", "")), "") +
+If(String.IsNullOrEmpty(in_Varianta), "", "&amp;dts=" + in_Varianta) +
+If(String.IsNullOrEmpty(in_PretMin) And String.IsNullOrEmpty(in_PretMax), "", "&amp;p=" + in_PretMin + ":" + in_PretMax) +
+If(String.IsNullOrEmpty(in_AnMin) And String.IsNullOrEmpty(in_AnMax), "", "&amp;fr=" + in_AnMin + ":" + in_AnMax) +
+If(String.IsNullOrEmpty(in_KmMin) And String.IsNullOrEmpty(in_KmMax), "", "&amp;ml=" + in_KmMin + ":" + in_KmMax) +
+If(String.IsNullOrEmpty(in_PutereMin) And String.IsNullOrEmpty(in_PutereMax), "", "&amp;pw=" + in_PutereMin + ":" + in_PutereMax) +
+If(String.IsNullOrEmpty(in_CcMin) And String.IsNullOrEmpty(in_CcMax), "", "&amp;cc=" + in_CcMin + ":" + in_CcMax) +
+If(String.IsNullOrEmpty(in_Zip), "", "&amp;zp=" + in_Zip + If(String.IsNullOrEmpty(in_Raza), "", "&amp;rd=" + in_Raza)) +
+If(Not String.IsNullOrEmpty(in_Combustibil) AndAlso dictCombustibil.ContainsKey(in_Combustibil), "&amp;ft=" + dictCombustibil(in_Combustibil), "") +
+If(Not String.IsNullOrEmpty(in_Transmisie) AndAlso dictTransmisie.ContainsKey(in_Transmisie), "&amp;tr=" + dictTransmisie(in_Transmisie), "") +
+If(Not String.IsNullOrEmpty(in_Caroserie) AndAlso dictCaroserie.ContainsKey(in_Caroserie), "&amp;c=" + dictCaroserie(in_Caroserie), "") +
+If(Not String.IsNullOrEmpty(in_Tara) AndAlso dictTara.ContainsKey(in_Tara), "&amp;cn=" + dictTara(in_Tara), "")]</InArgument>
+        </Assign.Value>
+      </Assign>
+      <uix:NApplicationCard AttachMode="ByInstance" CloseMode="[UiPath.UIAutomationNext.Enums.NAppCloseMode.Always]" DisplayName="Chrome Căutare autoturism pe mobile.ro – găse(2)" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="486.4,2012" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" InteractionMode="DebuggerApi" OpenMode="[UiPath.UIAutomationNext.Enums.NAppOpenMode.Always]" ScopeGuid="a02d8593-bdc5-4671-ac84-cbae44b038d2" Version="V2" WindowResize="Maximize">
+        <uix:NApplicationCard.Body>
+          <ActivityAction x:TypeArguments="x:Object">
+            <ActivityAction.Argument>
+              <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+            </ActivityAction.Argument>
+            <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="484.8,1809.6" sap2010:WorkflowViewState.IdRef="Sequence_5">
+              <sap:WorkflowViewStateService.ViewState>
+                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                </scg:Dictionary>
+              </sap:WorkflowViewStateService.ViewState>
+              <ui:Click AlterIfDisabled="{x:Null}" DelayBefore="{x:Null}" DelayMS="{x:Null}" SendWindowMessages="{x:Null}" SimulateClick="{x:Null}" ClickType="CLICK_SINGLE" ContinueOnError="True" DisplayName="Click 'BUTTON'" sap:VirtualizedContainerService.HintSize="451.2,143.2" sap2010:WorkflowViewState.IdRef="Click_1" KeyModifiers="None" MouseButton="BTN_LEFT">
+                <ui:Click.CursorPosition>
+                  <ui:CursorPosition Position="Center">
+                    <ui:CursorPosition.OffsetX>
+                      <InArgument x:TypeArguments="x:Int32" />
+                    </ui:CursorPosition.OffsetX>
+                    <ui:CursorPosition.OffsetY>
+                      <InArgument x:TypeArguments="x:Int32" />
+                    </ui:CursorPosition.OffsetY>
+                  </ui:CursorPosition>
+                </ui:Click.CursorPosition>
+                <ui:Click.Target>
+                  <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="1af009e9-f221-4811-b1ba-af3eda9fabe7" InformativeScreenshot="b87bf25aaaf6f18469916104d257bff4" Selector="&lt;webctrl tag='BUTTON' /&gt;">
+                    <ui:Target.TimeoutMS>
+                      <InArgument x:TypeArguments="x:Int32" />
+                    </ui:Target.TimeoutMS>
+                    <ui:Target.WaitForReady>
+                      <InArgument x:TypeArguments="ui:WaitForReady" />
+                    </ui:Target.WaitForReady>
+                  </ui:Target>
+                </ui:Click.Target>
+              </ui:Click>
+              <uix:NCheckState DisplayName="Check App State '0 LEVC(1)'" HealingAgentBehavior="Disabled" sap:VirtualizedContainerService.HintSize="451.2,573.6" sap2010:WorkflowViewState.IdRef="NCheckState_4" ScopeIdentifier="a02d8593-bdc5-4671-ac84-cbae44b038d2" Timeout="2" Version="V5">
+                <uix:NCheckState.IfExists>
+                  <Sequence DisplayName="Target appears" sap:VirtualizedContainerService.HintSize="449.6,181.6" sap2010:WorkflowViewState.IdRef="Sequence_11">
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                    <Throw Exception="[New BusinessRuleException(&quot;Cautarea nu a returnat nici un rezultat&quot;)]" sap:VirtualizedContainerService.HintSize="416,117.6" sap2010:WorkflowViewState.IdRef="Throw_2" />
+                  </Sequence>
+                </uix:NCheckState.IfExists>
+                <uix:NCheckState.IfNotExists>
+                  <Sequence DisplayName="Target does not appear" sap:VirtualizedContainerService.HintSize="449.6,94.4" sap2010:WorkflowViewState.IdRef="Sequence_12">
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                  </Sequence>
+                </uix:NCheckState.IfNotExists>
+                <uix:NCheckState.Target>
+                  <uix:TargetAnchorable BrowserURL="mobile.de/ro/vehicule/c%C4%83utare.html" DesignTimeRectangle="957, 825, 310, 53" ElementVisibilityArgument="Interactive" Guid="44bfa57f-c99d-4637-88bf-69a82c6bbfdf" ImageBase64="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" InformativeScreenshot="f8dd6fc5deffa7d9f34617c792e66aaf.png" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Căutare autoturism pe mobile.ro – găsește vehicule rapid și simplu' /&gt;" SearchSteps="Image" TargetType="ImageBased" Version="V6" WaitForReadyArgument="Interactive">
+                    <uix:TargetAnchorable.Anchors>
+                      <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                        <uix:Target CVScreenId="971fe04e-4fbd-40d1-9e75-7f38dacaef69" CvElementArea="1346, 674, 204, 61" CvTextArea="1396, 696, 131, 17" CvTextArgument="Salvare căutare" CvType="Button" DesignTimeRectangle="1348, 677, 200, 55" ElementType="Button" FuzzySelectorArgument="&lt;webctrl aaname='Salvare căutare' tag='BUTTON' type='button' class='button_Button__KMZFC button_Button--primary__GqPkD button_Button--large__IcbNw' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Salvare căutare' /&gt;" Guid="8d8f33d0-86d5-43ac-a3de-758c42f465e3" SearchSteps="FuzzySelector, CV" />
+                      </scg:List>
+                    </uix:TargetAnchorable.Anchors>
+                  </uix:TargetAnchorable>
+                </uix:NCheckState.Target>
+              </uix:NCheckState>
+              <uix:NCheckState DisplayName="Check App State 'SponsorizatCitroën C3'" HealingAgentBehavior="Disabled" sap:VirtualizedContainerService.HintSize="451.2,1028.8" sap2010:WorkflowViewState.IdRef="NCheckState_1" ScopeIdentifier="a02d8593-bdc5-4671-ac84-cbae44b038d2" Timeout="3" Version="V5">
+                <uix:NCheckState.IfExists>
+                  <Sequence DisplayName="Target appears" sap:VirtualizedContainerService.HintSize="449.6,558.4" sap2010:WorkflowViewState.IdRef="Sequence_3">
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                    <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="416,178.4" sap2010:WorkflowViewState.IdRef="LogMessage_2" Level="Info" Message="[&quot;MOBILE: Am gasit titlul! Incep extragerea.&quot;]" />
+                    <uix:NExtractDataGeneric x:TypeArguments="sd2:DataTable6" ContinueOnError="True" DisplayName="Extract Table Data 'FiltruPagina inițialăCă…'" ExtractDataSettings="&lt;Table xmlns:xsi='http://www.w3.org/2001/XMLSchema-instance' xmlns:xsd='http://www.w3.org/2001/XMLSchema' Type='Structured' AddCvHeader='true' IsScrollEnabled='false'&gt;&#xA;&#x9;&lt;Column xsi:type='DataColumn' ReferenceName='Column0' Name='Pret'&gt;&#xA;&#x9;&#x9;&lt;IsValidName&gt;true&lt;/IsValidName&gt;&#xA;&#x9;&#x9;&lt;ValidationErrorMessage /&gt;&#xA;&#x9;&#x9;&lt;IsExtra&gt;false&lt;/IsExtra&gt;&#xA;&#x9;&#x9;&lt;CanExtractSimilar&gt;true&lt;/CanExtractSimilar&gt;&#xA;&#x9;&#x9;&lt;Format xsi:type='TextColumnFormat' /&gt;&#xA;&#x9;&lt;/Column&gt;&#xA;&#x9;&lt;Column xsi:type='DataColumn' ReferenceName='Column1' Name='Titlu'&gt;&#xA;&#x9;&#x9;&lt;IsValidName&gt;true&lt;/IsValidName&gt;&#xA;&#x9;&#x9;&lt;ValidationErrorMessage /&gt;&#xA;&#x9;&#x9;&lt;IsExtra&gt;false&lt;/IsExtra&gt;&#xA;&#x9;&#x9;&lt;CanExtractSimilar&gt;true&lt;/CanExtractSimilar&gt;&#xA;&#x9;&#x9;&lt;Format xsi:type='TextColumnFormat' /&gt;&#xA;&#x9;&lt;/Column&gt;&#xA;&#x9;&lt;Column xsi:type='DataColumn' ReferenceName='Column2' Name='Titlu Url'&gt;&#xA;&#x9;&#x9;&lt;IsValidName&gt;true&lt;/IsValidName&gt;&#xA;&#x9;&#x9;&lt;ValidationErrorMessage /&gt;&#xA;&#x9;&#x9;&lt;IsExtra&gt;true&lt;/IsExtra&gt;&#xA;&#x9;&#x9;&lt;CanExtractSimilar&gt;true&lt;/CanExtractSimilar&gt;&#xA;&#x9;&#x9;&lt;Format xsi:type='TextColumnFormat' /&gt;&#xA;&#x9;&lt;/Column&gt;&#xA;&#x9;&lt;Column xsi:type='DataColumn' ReferenceName='Column4' Name='Date Tehnice'&gt;&#xA;&#x9;&#x9;&lt;IsValidName&gt;true&lt;/IsValidName&gt;&#xA;&#x9;&#x9;&lt;ValidationErrorMessage /&gt;&#xA;&#x9;&#x9;&lt;IsExtra&gt;false&lt;/IsExtra&gt;&#xA;&#x9;&#x9;&lt;CanExtractSimilar&gt;true&lt;/CanExtractSimilar&gt;&#xA;&#x9;&#x9;&lt;Format xsi:type='TextColumnFormat' /&gt;&#xA;&#x9;&lt;/Column&gt;&#xA;&#x9;&lt;Column xsi:type='DataNextLink' /&gt;&#xA;&lt;/Table&gt;" ExtractMetadata="&lt;extract&gt;&lt;row exact='1'&gt;&lt;webctrl tag='div' idx='2' /&gt;&lt;webctrl tag='div' idx='3' /&gt;&lt;webctrl tag='div' idx='2' /&gt;&lt;webctrl tag='div' idx='2' /&gt;&lt;webctrl tag='div' idx='2' /&gt;&lt;webctrl tag='article' /&gt;&lt;webctrl tag='section' idx='1' /&gt;&lt;webctrl tag='div' idx='1' /&gt;&lt;webctrl tag='div' idx='1' /&gt;&lt;webctrl tag='a' idx='1' /&gt;&lt;/row&gt;&lt;column exact='1' name='Column0' attr='fulltext'&gt;&lt;webctrl tag='div' idx='2' /&gt;&lt;webctrl tag='div' idx='3' /&gt;&lt;webctrl tag='div' idx='2' /&gt;&lt;webctrl tag='div' idx='2' /&gt;&lt;webctrl tag='div' idx='2' /&gt;&lt;webctrl tag='article' /&gt;&lt;webctrl tag='section' idx='1' /&gt;&lt;webctrl tag='div' idx='1' /&gt;&lt;webctrl tag='div' idx='1' /&gt;&lt;webctrl tag='a' idx='1' /&gt;&lt;webctrl tag='div' idx='2' /&gt;&lt;webctrl tag='div' idx='2' /&gt;&lt;webctrl tag='div' idx='1' /&gt;&lt;webctrl tag='div' idx='1' /&gt;&lt;webctrl tag='span' idx='1' /&gt;&lt;/column&gt;&lt;column exact='1' name='Column1' attr='fulltext' name2='Column2' attr2='href'&gt;&lt;webctrl tag='div' idx='2' /&gt;&lt;webctrl tag='div' idx='3' /&gt;&lt;webctrl tag='div' idx='2' /&gt;&lt;webctrl tag='div' idx='2' /&gt;&lt;webctrl tag='div' idx='2' /&gt;&lt;webctrl tag='article' /&gt;&lt;webctrl tag='section' idx='1' /&gt;&lt;webctrl tag='div' idx='1' /&gt;&lt;webctrl tag='div' idx='1' /&gt;&lt;webctrl tag='a' idx='1' /&gt;&lt;webctrl tag='div' idx='2' /&gt;&lt;webctrl tag='div' idx='1' /&gt;&lt;webctrl tag='h2' idx='1' /&gt;&lt;/column&gt;&lt;column exact='1' name='Column4' attr='fulltext'&gt;&lt;webctrl tag='div' idx='2' /&gt;&lt;webctrl tag='div' idx='3' /&gt;&lt;webctrl tag='div' idx='2' /&gt;&lt;webctrl tag='div' idx='2' /&gt;&lt;webctrl tag='div' idx='2' /&gt;&lt;webctrl tag='article' /&gt;&lt;webctrl tag='section' idx='1' /&gt;&lt;webctrl tag='div' idx='1' /&gt;&lt;webctrl tag='div' idx='1' /&gt;&lt;webctrl tag='a' idx='1' /&gt;&lt;webctrl tag='div' idx='3' /&gt;&lt;webctrl tag='section' idx='1' /&gt;&lt;webctrl tag='div' idx='1' /&gt;&lt;webctrl tag='div' idx='1' /&gt;&lt;/column&gt;&lt;/extract&gt;" ExtractedData="[dt_OferteAuto]" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,146.4" sap2010:WorkflowViewState.IdRef="NExtractDataGeneric`1_1" LimitExtractionTo="Rows" MaximumResults="200" ScopeIdentifier="a02d8593-bdc5-4671-ac84-cbae44b038d2" Version="V5">
+                      <uix:NExtractDataGeneric.NextLink>
+                        <uix:TargetAnchorable BrowserURL="mobile.de/ro/vehicule/c%C4%83utare.html" CVScreenId="8b9dd8f6-5d24-462d-8c4a-a0983cc44bb9" CvElementArea="1207, 792, 176, 60" CvTextArea="1229, 812, 102, 21" CvTextArgument="Mai departe" CvType="Button" DesignTimeRectangle="1210, 794, 171, 55" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aria-label='Mai departe' css-selector='body&amp;gt;div&amp;gt;main&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;nav&amp;gt;ul&amp;gt;li&amp;gt;button' tag='BUTTON' type='button' /&gt;" FuzzySelectorArgument="&lt;webctrl aria-label='Mai departe' class='button_Button__KMZFC button_Button--highlight__gIwzU button_Button--large__IcbNw' tag='BUTTON' type='button' aaname='Mai departe' matching:aria-label='fuzzy' fuzzylevel:aria-label='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Mai departe' /&gt;" Guid="8f797b83-efd5-46cb-90bc-448334b631df" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Căutare autoturism pe mobile.ro – găsește vehicule rapid și simplu' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
+                          <uix:TargetAnchorable.Anchors>
+                            <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                              <uix:Target CVScreenId="8b9dd8f6-5d24-462d-8c4a-a0983cc44bb9" CvElementArea="1207, 792, 176, 60" CvTextArea="1229, 812, 102, 21" CvTextArgument="Mai departe" CvType="Button" DesignTimeRectangle="1231, 809, 99, 25" ElementType="Text" FullSelectorArgument="&lt;webctrl aaname='Mai departe' class='button_Button__label__OceSI' tag='SPAN' /&gt;" FuzzySelectorArgument="&lt;webctrl aaname='Mai departe' class='button_Button__label__OceSI' tag='SPAN' type='' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Mai departe' /&gt;" Guid="4419bb0e-6b90-4b7c-9f82-36e2d60d5041" SearchSteps="FuzzySelector, CV" />
+                            </scg:List>
+                          </uix:TargetAnchorable.Anchors>
+                          <uix:TargetAnchorable.PointOffset>
+                            <uix:PointOffset X="0" Y="0" />
+                          </uix:TargetAnchorable.PointOffset>
+                        </uix:TargetAnchorable>
+                      </uix:NExtractDataGeneric.NextLink>
+                      <uix:NExtractDataGeneric.Target>
+                        <uix:TargetAnchorable BrowserURL="https://www.mobile.de/ro/vehicule/c%C4%83utare.html?isSearchRequest=true&amp;s=Car&amp;vc=Car&amp;ref=quickSearch" DesignTimeRectangle="9, 207, 1901, 12746" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='MAIN' /&gt;" Guid="f43bf8f8-eb42-46b8-96df-ed58c21a2588" InformativeScreenshot="2c3545fef02480773bb37d334365831c.png" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Căutare autoturism pe mobile.ro – găsește vehicule rapid și simplu' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                      </uix:NExtractDataGeneric.Target>
+                    </uix:NExtractDataGeneric>
+                    <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="416,169.6" sap2010:WorkflowViewState.IdRef="LogMessage_3" Level="Info" Message="[&quot;MOBILE: Extragere gata. Randuri gasite: &quot; + dt_OferteAuto.RowCount.ToString]" />
+                  </Sequence>
+                </uix:NCheckState.IfExists>
+                <uix:NCheckState.IfNotExists>
+                  <Sequence DisplayName="Target does not appear" sap:VirtualizedContainerService.HintSize="449.6,181.6" sap2010:WorkflowViewState.IdRef="Sequence_4">
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                    <Throw Exception="[New BusinessRuleException(&quot;MOBILE: Validarea paginii a esuat. Titlul nu corespunde cu marca cautata.&quot;)]" sap:VirtualizedContainerService.HintSize="416,117.6" sap2010:WorkflowViewState.IdRef="Throw_1" />
+                  </Sequence>
+                </uix:NCheckState.IfNotExists>
+                <uix:NCheckState.Target>
+                  <uix:TargetAnchorable BrowserURL="mobile.de/ro/vehicule/c%C4%83utare.html" CVScreenId="9da1bc2c-81aa-40a7-9a09-01b4a2ec3110" DesignTimeRectangle="1045, 620, 215, 26" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="[string.Format(&quot;&lt;webctrl tag='H2' type='' class='*ListingTitle_title*' aaname='{0}' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;&quot;, in_Marca)]" Guid="bf34eecc-9537-48e1-b7a9-3268ec5165d7" InformativeScreenshot="8b030808cb879e599ddbac7b885f16ff.png" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Căutare autoturism pe mobile.ro – găsește vehicule rapid și simplu' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                </uix:NCheckState.Target>
+              </uix:NCheckState>
+            </Sequence>
+          </ActivityAction>
+        </uix:NApplicationCard.Body>
+        <uix:NApplicationCard.OCREngine>
+          <ActivityFunc x:TypeArguments="sd:Image, scg:IEnumerable(scg:KeyValuePair(sd1:Rectangle, x:String))">
+            <ActivityFunc.Argument>
+              <DelegateInArgument x:TypeArguments="sd:Image" Name="Image" />
+            </ActivityFunc.Argument>
+          </ActivityFunc>
+        </uix:NApplicationCard.OCREngine>
+        <uix:NApplicationCard.TargetApp>
+          <uix:TargetApp Area="-9, -9, 1938, 1158" BrowserType="Chrome" ContentHash="Ygz1UtB3J0St0btW4POrDQ" IconBase64="iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAEnQAABJ0Ad5mH3gAAABqSURBVDhPY/hlw/AfGZMKGEaIAWf3X0EXggOsBsxqWPHflCEQhQ0zJMOhFoVP0AAQDcIgjTBxEAaxCRoAo0GaYQYgyxE0AKYQZgCyoUQbAAIwzcjeIsoAmCJ0PkEDsAFcUUm0AbjAMDAAAJ4KKIrVMH5rAAAAAElFTkSuQmCC" InformativeScreenshot="1d775431135af88d28362a9e41a91079.jpg" Reference="VPvsKLWiW0qnDSwvXFJLjw/duwmivPVGkKbregTXO0T4w" Selector="&lt;html app='chrome.exe' title='Căutare autoturism pe mobile.ro – găsește vehicule rapid și simplu' /&gt;" Url="[out_FullUrl]" Version="V2">
+            <uix:TargetApp.Arguments>
+              <InArgument x:TypeArguments="x:String" />
+            </uix:TargetApp.Arguments>
+            <uix:TargetApp.WorkingDirectory>
+              <InArgument x:TypeArguments="x:String" />
+            </uix:TargetApp.WorkingDirectory>
+          </uix:TargetApp>
+        </uix:NApplicationCard.TargetApp>
+      </uix:NApplicationCard>
+      <ui:ForEachRow ColumnNames="{x:Null}" CurrentIndex="{x:Null}" DataTable="[dt_OferteAuto]" DisplayName="For Each Row in Data Table" sap:VirtualizedContainerService.HintSize="486.4,519.2" sap2010:WorkflowViewState.IdRef="ForEachRow_1">
+        <ui:ForEachRow.Body>
+          <ActivityAction x:TypeArguments="sd3:DataRow">
+            <ActivityAction.Argument>
+              <DelegateInArgument x:TypeArguments="sd3:DataRow" Name="CurrentRow" />
+            </ActivityAction.Argument>
+            <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="449.6,337.6" sap2010:WorkflowViewState.IdRef="Sequence_6">
+              <sap:WorkflowViewStateService.ViewState>
+                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                </scg:Dictionary>
+              </sap:WorkflowViewStateService.ViewState>
+              <u:NewActivity sap:VirtualizedContainerService.HintSize="416,273.6" sap2010:WorkflowViewState.IdRef="NewActivity_2" in_BrutPrice="[CurrentRow(&quot;Pret&quot;).ToString]" in_BrutTitle="[CurrentRow(&quot;Titlu&quot;).ToString]" out_CleanPrice="[CurrentRow(&quot;Pret&quot;)]" out_CleanTitle="[CurrentRow(&quot;Titlu&quot;)]" />
+            </Sequence>
+          </ActivityAction>
+        </ui:ForEachRow.Body>
+      </ui:ForEachRow>
+      <ui:WriteRange StartingCell="{x:Null}" WorkbookPathResource="{x:Null}" DataTable="[dt_OferteAuto]" DisplayName="Write Range Workbook" sap:VirtualizedContainerService.HintSize="486.4,148" sap2010:WorkflowViewState.IdRef="WriteRange_1" SheetName="Sheet1" WorkbookPath="Oferte_Mobile.xlsx" />
+      <Assign sap:VirtualizedContainerService.HintSize="486.4,165.6" sap2010:WorkflowViewState.IdRef="Assign_6">
+        <Assign.To>
+          <OutArgument x:TypeArguments="x:String">[out_RaportMobilePath]</OutArgument>
+        </Assign.To>
+        <Assign.Value>
+          <InArgument x:TypeArguments="x:String">["Oferte_Mobile.xlsx"]</InArgument>
+        </Assign.Value>
+      </Assign>
+    </Sequence>
+  </Sequence>
+</Activity>

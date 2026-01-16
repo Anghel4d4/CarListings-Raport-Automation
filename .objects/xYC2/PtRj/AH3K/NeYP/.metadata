@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Verification target",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "NeYPjA-ro06nxZhns7LnNA",
+  "Reference": "VPvsKLWiW0qnDSwvXFJLjw/NeYPjA-ro06nxZhns7LnNA",
+  "ParentRef": "VPvsKLWiW0qnDSwvXFJLjw/AH3K84HGsUOEetSyKm2AfQ",
+  "Created": "2026-01-14T18:56:15.1179247Z",
+  "Updated": "2026-01-14T18:56:15.1179247Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.22.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Open listing detailsMer…(1)",
+  "Type": "Element",
+  "Id": "SpkWAb1duEiLULEXudiigA",
+  "Reference": "VPvsKLWiW0qnDSwvXFJLjw/SpkWAb1duEiLULEXudiigA",
+  "ParentRef": "VPvsKLWiW0qnDSwvXFJLjw/CRtWUZZNyUu5WICuN3Hjqg",
+  "Created": "2026-01-13T15:35:36.5661293Z",
+  "Updated": "2026-01-13T15:35:36.5661293Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.22.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="KK30yGV2YUGbY-tPzcJxUw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="autoscout24.ro/lst/mercedes-benz/clasa-c-(toate)" CVScreenId="856f3b84-b14a-432e-aac8-34a4b4cad861" CvType="AnyWordGroup" DesignTimeRectangle="986, 491, 162, 33" ElementType="Text" ElementVisibilityArgument="Interactive" Guid="48e67944-f7df-48c7-a138-643743f2e0de" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Oferte autovehicule rulate pe AutoScout24' /&gt;" SearchSteps="CV" TargetType="ComputerVisionBased" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="09d1068d1a14049e6a028de4014ea430.png" xmlns="">0GCTpwEgchUSXQxT4Ku0tMQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

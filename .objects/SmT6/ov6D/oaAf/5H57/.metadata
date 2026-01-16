@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Prima înmatriculare",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "5H57Ni3UXkWRM8xxsdXW5A",
+  "Reference": "VPvsKLWiW0qnDSwvXFJLjw/5H57Ni3UXkWRM8xxsdXW5A",
+  "ParentRef": "VPvsKLWiW0qnDSwvXFJLjw/oaAfasnNn0ipLvHfJ311ZA",
+  "Created": "2026-01-13T18:28:50.4295387Z",
+  "Updated": "2026-01-13T18:28:50.4295387Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.22.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

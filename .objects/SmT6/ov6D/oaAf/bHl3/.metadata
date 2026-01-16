@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Kilometraj",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "bHl3YATHRUe6XN7VAGLBzw",
+  "Reference": "VPvsKLWiW0qnDSwvXFJLjw/bHl3YATHRUe6XN7VAGLBzw",
+  "ParentRef": "VPvsKLWiW0qnDSwvXFJLjw/oaAfasnNn0ipLvHfJ311ZA",
+  "Created": "2026-01-13T18:28:14.3961652Z",
+  "Updated": "2026-01-13T18:28:14.3961652Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.22.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "exportedBy": null,
+  "bundleHash": null,
+  "version": "1.0.0.0",
+  "jitAssemblyCompilerCommands": [
+    {
+      "providerName": "TypedDataTable",
+      "typedDataTableDto": {
+        "id": 1,
+        "idRef": "NExtractDataGeneric`1_1",
+        "hash": "NExtractDataGeneric`1_1|DataTable|SMxNXVMe7oyS7y6eOFNXc7YHooR3nuKtiyaMfi0Sqo",
+        "dataType": "System.Data.DataTable, System.Data.Common",
+        "columns": [
+          {
+            "columnName": "Pret",
+            "dataType": "System.String, System.Private.CoreLib"
+          }
+        ]
+      },
+      "entityAssemblyKey": {
+        "name": "Studio.Generated.TypedDataTable1",
+        "hash": "NExtractDataGeneric`1_1|DataTable|5forUBqRKI2pYWlB4HzKewrky6oS4feYcBVNGJWng",
+        "assemblyName": "Studio.Generated.TypedDataTable1"
+      }
+    },
+    {
+      "providerName": "TypedDataTable",
+      "typedDataTableDto": {
+        "id": 2,
+        "idRef": "NExtractDataGeneric`1_2",
+        "hash": "NExtractDataGeneric`1_2|DataTable|WazQ656oM8I7328YY59wfUvui8s662npg9InFBHcj0o",
+        "dataType": "System.Data.DataTable, System.Data.Common",
+        "columns": [
+          {
+            "columnName": "New column 0",
+            "dataType": "System.String, System.Private.CoreLib"
+          }
+        ]
+      },
+      "entityAssemblyKey": {
+        "name": "Studio.Generated.TypedDataTable2",
+        "hash": "NExtractDataGeneric`1_2|DataTable|Ghx7B0xVJtichchhVeG4apthku6gjAJEA9PMyNWrA",
+        "assemblyName": "Studio.Generated.TypedDataTable2"
+      }
+    },
+    {
+      "providerName": "TypedDataTable",
+      "typedDataTableDto": {
+        "id": 3,
+        "idRef": "NExtractDataGeneric`1_3",
+        "hash": "NExtractDataGeneric`1_3|DataTable|zWZ2Fv11kZvj9wnuUl8uQOsj98u0oHMAQ4Yg2hGFc",
+        "dataType": "System.Data.DataTable, System.Data.Common",
+        "columns": [
+          {
+            "columnName": "Pret",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "Titlu",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "Titlu Url",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "Date Tehnice",
+            "dataType": "System.String, System.Private.CoreLib"
+          }
+        ]
+      },
+      "entityAssemblyKey": {
+        "name": "Studio.Generated.TypedDataTable3",
+        "hash": "NExtractDataGeneric`1_3|DataTable|vfsZbC0KHt6pAM297oIT3AfrYbKxjwKAcpBFeqyE",
+        "assemblyName": "Studio.Generated.TypedDataTable3"
+      }
+    },
+    {
+      "providerName": "TypedDataTable",
+      "typedDataTableDto": {
+        "id": 4,
+        "idRef": "NExtractDataGeneric`1_3",
+        "hash": "NExtractDataGeneric`1_3|DataTable|S6UwnpwUKfBOQBE2AgPgC0cvsI7N7f6bbtywdaiCLM",
+        "dataType": "System.Data.DataTable, System.Data.Common",
+        "columns": [
+          {
+            "columnName": "DateBrute",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "DateBrute Url",
+            "dataType": "System.String, System.Private.CoreLib"
+          }
+        ]
+      },
+      "entityAssemblyKey": {
+        "name": "Studio.Generated.TypedDataTable4",
+        "hash": "NExtractDataGeneric`1_3|DataTable|TtOQVVzZsrk5FfHUBAHzR2CU9fnjGFlVvuUztB0s7zg",
+        "assemblyName": "Studio.Generated.TypedDataTable4"
+      }
+    },
+    {
+      "providerName": "TypedDataTable",
+      "typedDataTableDto": {
+        "id": 5,
+        "idRef": "NExtractDataGeneric`1_4",
+        "hash": "NExtractDataGeneric`1_4|DataTable|QX2gH5QwsfxiQpgycKldxCeF7ywWnoq4IWjoKu6jPE",
+        "dataType": "System.Data.DataTable, System.Data.Common",
+        "columns": [
+          {
+            "columnName": "UrlMasina",
+            "dataType": "System.String, System.Private.CoreLib"
+          }
+        ]
+      },
+      "entityAssemblyKey": {
+        "name": "Studio.Generated.TypedDataTable5",
+        "hash": "NExtractDataGeneric`1_4|DataTable|cRRRIRYGO5dRAA0w5pF8t88XNabfc8WMVghGSXOlEv4",
+        "assemblyName": "Studio.Generated.TypedDataTable5"
+      }
+    },
+    {
+      "providerName": "TypedDataTable",
+      "typedDataTableDto": {
+        "id": 6,
+        "idRef": "NExtractDataGeneric`1_1",
+        "hash": "NExtractDataGeneric`1_1|DataTable|zWZ2Fv11kZvj9wnuUl8uQOsj98u0oHMAQ4Yg2hGFc",
+        "dataType": "System.Data.DataTable, System.Data.Common",
+        "columns": [
+          {
+            "columnName": "Pret",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "Titlu",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "Titlu Url",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "Date Tehnice",
+            "dataType": "System.String, System.Private.CoreLib"
+          }
+        ]
+      },
+      "entityAssemblyKey": {
+        "name": "Studio.Generated.TypedDataTable6",
+        "hash": "NExtractDataGeneric`1_1|DataTable|vfsZbC0KHt6pAM297oIT3AfrYbKxjwKAcpBFeqyE",
+        "assemblyName": "Studio.Generated.TypedDataTable6"
+      }
+    }
+  ]
+}

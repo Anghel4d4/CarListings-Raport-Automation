@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="lyKKi9Q730KVQjVNJqPq_w" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:p="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="https://www.mobile.de/ro/vehicule/c%C4%83utare.html?isSearchRequest=true&amp;s=Car&amp;vc=Car&amp;ref=quickSearch" DesignTimeRectangle="9, -293, 1901, 12962" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='MAIN' /&gt;" Guid="2752818f-89a1-4294-9d0c-7b4c629f702f" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Căutare autoturism pe mobile.ro – găsește vehicule rapid și simplu' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="7411c04aa69ca0e86574ab2671eea1f8.png" xmlns="">08_qTytx8bkmnqFcX2of-lQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">ExtractDataGeneric</x:String>
+    <p:InArgument x:TypeArguments="x:String" x:Key="ExtractDataSettings" xml:space="preserve">&lt;Table xmlns:xsi='http://www.w3.org/2001/XMLSchema-instance' xmlns:xsd='http://www.w3.org/2001/XMLSchema' Type='Structured' AddCvHeader='true' IsScrollEnabled='false'&gt;
+	&lt;Column xsi:type='DataColumn' ReferenceName='Column0' Name='Pret' Sort='Asc'&gt;
+		&lt;IsValidName&gt;true&lt;/IsValidName&gt;
+		&lt;ValidationErrorMessage /&gt;
+		&lt;IsExtra&gt;false&lt;/IsExtra&gt;
+		&lt;CanExtractSimilar&gt;true&lt;/CanExtractSimilar&gt;
+		&lt;Format xsi:type='TextColumnFormat' /&gt;
+	&lt;/Column&gt;
+	&lt;Column xsi:type='DataNextLink' /&gt;
+&lt;/Table&gt;</p:InArgument>
+    <TargetAnchorable x:Key="NextLinkTarget" BrowserURL="mobile.de/ro/vehicule/c%C4%83utare.html" CVScreenId="bb4fcb3c-c407-452d-bcb3-d3884725cbac" CvElementArea="1206, 730, 176, 60" CvTextArea="1229, 751, 102, 20" CvTextArgument="Mai departe" CvType="Button" DesignTimeRectangle="1210, 732, 171, 55" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aria-label='Mai departe' css-selector='body&amp;gt;div&amp;gt;main&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;nav&amp;gt;ul&amp;gt;li&amp;gt;button' tag='BUTTON' type='button' /&gt;" FuzzySelectorArgument="&lt;webctrl aria-label='Mai departe' class='button_Button__KMZFC button_Button--highlight__gIwzU button_Button--large__IcbNw' tag='BUTTON' type='button' aaname='Mai departe' matching:aria-label='fuzzy' fuzzylevel:aria-label='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Mai departe' /&gt;" Guid="76afacf2-4e8a-40e1-b629-7873f1329a00" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Căutare autoturism pe mobile.ro – găsește vehicule rapid și simplu' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="bb4fcb3c-c407-452d-bcb3-d3884725cbac" CvElementArea="1206, 730, 176, 60" CvTextArea="1229, 751, 102, 20" CvTextArgument="Mai departe" CvType="Button" DesignTimeRectangle="1231, 747, 99, 25" ElementType="Text" FullSelectorArgument="&lt;webctrl aaname='Mai departe' class='button_Button__label__OceSI' tag='SPAN' /&gt;" FuzzySelectorArgument="&lt;webctrl aaname='Mai departe' class='button_Button__label__OceSI' tag='SPAN' type='' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Mai departe' /&gt;" Guid="e085b9f4-fcac-4109-9002-be0ed4e1491b" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <TargetAnchorable.PointOffset>
+        <PointOffset X="0" Y="0" />
+      </TargetAnchorable.PointOffset>
+    </TargetAnchorable>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

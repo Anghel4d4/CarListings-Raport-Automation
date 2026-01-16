@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="2rD8vKUmC0GzgGz1j3rrTw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="autoscout24.ro/oferte/mercedes-benz-c-350-lim-s-dach-kamera-memory-led-navi-voll-benzina-negru-fb0ee918-4004-405c-8033-67ed933c38c8" CVScreenId="1e7e64a1-74ac-48b3-9369-65807a9c9e41" CvType="AnyWordGroup" DesignTimeRectangle="361, 302, 194, 30" ElementType="Text" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl parentid='__next' tag='DIV' type='' class='VehicleOverview_itemText__AI4dA' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' /&gt;" Guid="11461ed9-749f-42e8-9ba5-a0e8e6254b11" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Mercedes-Benz C 350 Berlină vehicul second hand pe Negru in Berlin pentru € 14.190.' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="1e7e64a1-74ac-48b3-9369-65807a9c9e41" CvTextArea="359, 279, 91, 23" CvTextArgument="Kilometraj" CvType="Text" DesignTimeRectangle="361, 272, 194, 30" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Kilometraj' parentid='__next' tag='DIV' type='' class='VehicleOverview_itemTitle__S2_lb' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Kilometraj' /&gt;" Guid="9802322c-6714-49bd-9440-fd33420ffc6b" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="173c8cb6bdd3bfedc0e084bf848e6e61.png" xmlns="">0QHP7G_0DAESguNpD82ym-w</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="bIkgMuHIR0-1R6t9aZToeA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:p="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="https://www.autoscout24.ro/lst/mercedes-benz/clasa-c-(toate)?atype=C&amp;cy=D&amp;desc=0&amp;fregfrom=2009&amp;fregto=2026&amp;kmfrom=2500&amp;kmto=200000&amp;lat=52.51273&amp;lon=13.44551&amp;powerfrom=1&amp;powerto=800&amp;powertype=kw&amp;pricefrom=1000&amp;priceto=100000&amp;search_id=1pmdpknzcmg&amp;sort=standard&amp;source=detailsearch&amp;ustate=N%2CU&amp;zip=10243%20Berlin&amp;zipr=200" DesignTimeRectangle="639, -6499, 1008, 12683" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='main-target' tag='MAIN' /&gt;" Guid="46466b58-38a5-4d08-81ae-972b567c3f47" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Oferte autovehicule rulate pe AutoScout24' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="c11eb276c9d9eb609a9ac6b6b9af3111.png" xmlns="">09HDktVoieUevMyXAEt14_Q</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">ForEachUiElement</x:String>
+    <p:InArgument x:TypeArguments="x:String" x:Key="ExtractDataSettings" xml:space="preserve">&lt;Table xmlns:xsi='http://www.w3.org/2001/XMLSchema-instance' xmlns:xsd='http://www.w3.org/2001/XMLSchema' Type='Structured' AddCvHeader='true' IsScrollEnabled='false'&gt;
+	&lt;Column xsi:type='DataColumn' ReferenceName='Column0' Name='CarCard'&gt;
+		&lt;IsValidName&gt;true&lt;/IsValidName&gt;
+		&lt;ValidationErrorMessage /&gt;
+		&lt;IsExtra&gt;false&lt;/IsExtra&gt;
+		&lt;CanExtractSimilar&gt;true&lt;/CanExtractSimilar&gt;
+		&lt;Format xsi:type='TextColumnFormat' /&gt;
+	&lt;/Column&gt;
+	&lt;Column xsi:type='DataNextLink' /&gt;
+&lt;/Table&gt;</p:InArgument>
+    <TargetAnchorable x:Key="NextLinkTarget" BrowserURL="autoscout24.ro/lst/mercedes-benz/clasa-c-(toate)" CVScreenId="73bcff42-e3f7-413a-ab8a-bea4b0945a9c" CvElementArea="1592, 815, 24, 28" CvTextArea="1516, 817, 63, 21" CvTextArgument="Înainte" CvType="ArrowButton" DesignTimeRectangle="1489, 799, 155, 60" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aria-label='Mergeți la pagina următoare' tag='BUTTON' type='button' /&gt;" FuzzySelectorArgument="&lt;webctrl aria-label='Mergeți la pagina următoare' tag='BUTTON' type='button' class='' aaname='Înainte' matching:aria-label='fuzzy' fuzzylevel:aria-label='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Înainte' /&gt;" Guid="0bb6ed97-ddd7-4a06-a687-818fd8088f18" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Oferte autovehicule rulate pe AutoScout24' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="73bcff42-e3f7-413a-ab8a-bea4b0945a9c" CvTextArea="1516, 817, 63, 21" CvTextArgument="Înainte" CvType="Text" DesignTimeRectangle="1519, 819, 60, 20" ElementType="Text" FullSelectorArgument="&lt;webctrl aaname='Înainte' parentid='main-target' tag='P' /&gt;" FuzzySelectorArgument="&lt;webctrl aaname='Înainte' parentid='main-target' tag='P' type='' class='' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Înainte' /&gt;" Guid="54b16048-1b1d-46c0-b2d7-a0f77f2ffe94" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <TargetAnchorable.PointOffset>
+        <PointOffset X="0" Y="0" />
+      </TargetAnchorable.PointOffset>
+    </TargetAnchorable>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,14 @@
+﻿{
+  "Name": "0 LEVC(1)",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "HORoNR4QlE-VkcuZ6bU15A",
+  "Reference": "VPvsKLWiW0qnDSwvXFJLjw/HORoNR4QlE-VkcuZ6bU15A",
+  "ParentRef": "VPvsKLWiW0qnDSwvXFJLjw/duwmivPVGkKbregTXO0T4w",
+  "Created": "2026-01-14T21:45:23.7919659Z",
+  "Updated": "2026-01-14T21:45:23.7919659Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.22.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

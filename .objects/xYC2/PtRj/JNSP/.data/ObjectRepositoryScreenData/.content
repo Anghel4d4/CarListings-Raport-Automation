@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryScreenData ContentHash="w_cl23Qp1Eu8CPQroQ8Y1g" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryScreenData.Data>
+    <TargetApp x:Key="TargetApp" Area="-9, -9, 1938, 1158" BrowserType="Chrome" IconBase64="iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAEnQAABJ0Ad5mH3gAAABqSURBVDhPY/hlw/AfGZMKGEaIAWf3X0EXggOsBsxqWPHflCEQhQ0zJMOhFoVP0AAQDcIgjTBxEAaxCRoAo0GaYQYgyxE0AKYQZgCyoUQbAAIwzcjeIsoAmCJ0PkEDsAFcUUm0AbjAMDAAAJ4KKIrVMH5rAAAAAElFTkSuQmCC" Selector="&lt;html app='chrome.exe' title='Căutare autoturism pe mobile.ro – găsește vehicule rapid și simplu' /&gt;" Url="https://www.mobile.de/ro/vehicule/c%C4%83utare.html?isSearchRequest=true&amp;s=Car&amp;vc=Car&amp;ms=17200%3B198&amp;ref=quickSearch" Version="V2">
+      <imageRef attrName="InformativeScreenshot" originalValue="a3371a6913a7a05c53a0d0639e3ee00a.jpg" xmlns="">04o-K6yhUCUm-B3XcEX1Qcw</imageRef>
+    </TargetApp>
+  </ObjectRepositoryScreenData.Data>
+</ObjectRepositoryScreenData>

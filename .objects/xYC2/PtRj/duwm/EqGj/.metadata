@@ -1,0 +1,13 @@
+﻿{
+  "Name": "chrome.exe Căutare auto…",
+  "Type": "Element",
+  "Id": "EqGjtMniL0ejMvYsktJ_Zg",
+  "Reference": "VPvsKLWiW0qnDSwvXFJLjw/EqGjtMniL0ejMvYsktJ_Zg",
+  "ParentRef": "VPvsKLWiW0qnDSwvXFJLjw/duwmivPVGkKbregTXO0T4w",
+  "Created": "2026-01-12T22:10:34.1495829Z",
+  "Updated": "2026-01-12T22:10:34.1495829Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.22.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

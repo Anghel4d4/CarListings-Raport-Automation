@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome Căutare autoturism pe mobile.ro – găse(1)",
+  "Type": "Screen",
+  "Id": "JNSPAQtED06omhRVXZ-v8Q",
+  "Reference": "VPvsKLWiW0qnDSwvXFJLjw/JNSPAQtED06omhRVXZ-v8Q",
+  "ParentRef": "VPvsKLWiW0qnDSwvXFJLjw/PtRjzpX7A0-NFNp4CYbnCQ",
+  "Created": "2026-01-12T21:50:10.9154436Z",
+  "Updated": "2026-01-12T21:50:10.9154436Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.22.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

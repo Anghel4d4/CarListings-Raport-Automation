@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="vSusTV5PdkWx9EGI6ci3VA" Reference="VPvsKLWiW0qnDSwvXFJLjw/HORoNR4QlE-VkcuZ6bU15A" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="mobile.de/ro/vehicule/c%C4%83utare.html" CVScreenId="73153707-3d99-413d-9dce-cf8d3c0721f7" CvTextArea="675, 546, 85, 22" CvTextArgument="0" CvType="Text" DesignTimeRectangle="677, 545, 871, 25" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='H1' aaname='0' /&gt;" Guid="5e53cc6c-bf0f-47cc-820f-a994eb60b60f" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Căutare autoturism pe mobile.ro – găsește vehicule rapid și simplu' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="None">
+      <imageRef attrName="InformativeScreenshot" originalValue="6a2e3d9981f0b7c7a1d9b0c408f48877.png" xmlns="">0lOviA5Yo8ES2hZAbZp7YBA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">CheckState</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

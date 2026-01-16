@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="gDfV4gNe5Eme54OumN5ykw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="autoscout24.ro/oferte/mercedes-benz-c-350-lim-s-dach-kamera-memory-led-navi-voll-benzina-negru-fb0ee918-4004-405c-8033-67ed933c38c8" CVScreenId="f4168e33-4b17-48e1-806b-252933ad0509" CvType="AnyWordGroup" DesignTimeRectangle="1111, 462, 130, 53" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl parentid='__next' tag='SPAN' type='' class='PriceInfo_price__XU0aF' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' /&gt;" Guid="593e6942-d7dd-4010-a24e-eea1b86c5952" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Mercedes-Benz C 350 Berlină vehicul second hand pe Negru in Berlin pentru € 14.190.' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="f6766d737670af98d987ef2f575795de.png" xmlns="">0g5nxMu7tr0i6-_RS6aHP7g</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

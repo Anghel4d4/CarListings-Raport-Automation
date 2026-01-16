@@ -1,0 +1,13 @@
+﻿{
+  "Name": "FiltruPagina inițialăCă…(1)",
+  "Type": "Element",
+  "Id": "mrqjY_JnLkySq_g0PvsNAg",
+  "Reference": "VPvsKLWiW0qnDSwvXFJLjw/mrqjY_JnLkySq_g0PvsNAg",
+  "ParentRef": "VPvsKLWiW0qnDSwvXFJLjw/duwmivPVGkKbregTXO0T4w",
+  "Created": "2026-01-12T23:06:02.8254789Z",
+  "Updated": "2026-01-12T23:06:02.8254789Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.22.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

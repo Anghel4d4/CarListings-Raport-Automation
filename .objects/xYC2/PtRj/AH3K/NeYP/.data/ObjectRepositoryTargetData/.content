@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="qj-Hr5VUF0OQKHQQbubnwg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="mobile.de/ro" CVScreenId="71509efc-a6c4-4884-9f9b-bf601e929b35" CvElementArea="1098, 824, 267, 52" CvTextArea="1194, 841, 76, 17" CvTextArgument="De acord" CvType="Button" DesignTimeRectangle="1102, 826, 261, 47" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='BUTTON' /&gt;" Guid="21fea7f6-fb84-4103-9d30-14ce5defb0c4" ScopeSelectorArgument="&lt;html app='chrome.exe' title='mobile.de maşini noi și second-hand - Piața dvs. de vehicule din Europa' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="4dc5897b120bf369b3b0a3330d5143b1.png" xmlns="">0I1B8NwPLmEWst-Vn0HWObQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

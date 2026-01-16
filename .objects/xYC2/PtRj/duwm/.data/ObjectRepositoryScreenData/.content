@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryScreenData ContentHash="Ygz1UtB3J0St0btW4POrDQ" Reference="VPvsKLWiW0qnDSwvXFJLjw/duwmivPVGkKbregTXO0T4w" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:p="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryScreenData.Data>
+    <TargetApp x:Key="TargetApp" Area="-9, -9, 1938, 1158" BrowserType="Chrome" ContentHash="u3QWyT23gkegQvTmhduWnw" IconBase64="iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAEnQAABJ0Ad5mH3gAAABqSURBVDhPY/hlw/AfGZMKGEaIAWf3X0EXggOsBsxqWPHflCEQhQ0zJMOhFoVP0AAQDcIgjTBxEAaxCRoAo0GaYQYgyxE0AKYQZgCyoUQbAAIwzcjeIsoAmCJ0PkEDsAFcUUm0AbjAMDAAAJ4KKIrVMH5rAAAAAElFTkSuQmCC" Reference="VPvsKLWiW0qnDSwvXFJLjw/duwmivPVGkKbregTXO0T4w" Selector="&lt;html app='chrome.exe' title='Căutare autoturism pe mobile.ro – găsește vehicule rapid și simplu' /&gt;" Url="[out_FullUrl]" Version="V2">
+      <TargetApp.Arguments>
+        <p:InArgument x:TypeArguments="x:String" />
+      </TargetApp.Arguments>
+      <TargetApp.WorkingDirectory>
+        <p:InArgument x:TypeArguments="x:String" />
+      </TargetApp.WorkingDirectory>
+      <imageRef attrName="InformativeScreenshot" originalValue="1d775431135af88d28362a9e41a91079.jpg" xmlns="">0sw5F9rlulkKyXj5_ImcLWg</imageRef>
+    </TargetApp>
+    <scg:List x:TypeArguments="ObjectRepositoryVariableData" x:Key="Variables" Capacity="1">
+      <ObjectRepositoryVariableData Name="out_FullUrl" />
+    </scg:List>
+  </ObjectRepositoryScreenData.Data>
+</ObjectRepositoryScreenData>

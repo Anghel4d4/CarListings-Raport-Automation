@@ -1,0 +1,6 @@
+{
+  "Name": "Car_Dealership_Automate_Offers",
+  "ProjectType": "Process",
+  "Description": "Blank Process",
+  "MainFile": "Main.xaml"
+}

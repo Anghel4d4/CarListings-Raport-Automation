@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Accept tot",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "AckgNqfEwEqls_oHGi2HaA",
+  "Reference": "VPvsKLWiW0qnDSwvXFJLjw/AckgNqfEwEqls_oHGi2HaA",
+  "ParentRef": "VPvsKLWiW0qnDSwvXFJLjw/m2e0xblH0EybUxGSAyVDzg",
+  "Created": "2026-01-14T18:46:53.3929545Z",
+  "Updated": "2026-01-14T18:46:53.3929545Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.22.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

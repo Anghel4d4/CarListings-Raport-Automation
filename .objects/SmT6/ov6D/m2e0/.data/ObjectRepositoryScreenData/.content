@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryScreenData ContentHash="hHSjn8GIjUivgBJjqE4ohg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryScreenData.Data>
+    <TargetApp x:Key="TargetApp" Area="0, 0, 0, 0" Selector="&lt;html app='chrome.exe' title='AutoScout24 este site-ul de vânzări auto european pentru autovehicule rulate şi noi' /&gt;" Url="autoscout24.ro" />
+  </ObjectRepositoryScreenData.Data>
+</ObjectRepositoryScreenData>

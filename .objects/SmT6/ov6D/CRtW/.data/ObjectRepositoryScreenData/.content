@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryScreenData ContentHash="6x46ShNyu0SsMQm-hd-o4Q" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryScreenData.Data>
+    <TargetApp x:Key="TargetApp" Area="-9, -9, 1938, 1158" BrowserType="Chrome" IconBase64="iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAEnQAABJ0Ad5mH3gAAAFVSURBVDhPYzA2Nv5PCWZAFyAV088AIyPj/4aGxv8NDEzAbAwDQBK4MEje2trwv6+Pzv+sTNX/Xp66cEMYjIyN/1tZGf5PTlb7nxCv/j8uTuN/SrLa/7xc5f91tfL/J0+S+r9mlfD/Y0d4/t+/w/b/7Sum/yXFSnCDGUDO8vTU/X/zGvv/d6+Z/r95yQSmP71n/P/1E8P/H18Y/v/4CsHfPkNwR7ssqgEgpz24y/b/+xeIApBGXBhk0Lo1wv9NTKBeMDQ0+e/np/P/4X1WgpphBpw/w/3f3t4AHA5gAwIDtf8/eYjdAJAYyGUgjSAaFAY7twv8d3LURxgQGqL1/+E91v9fPiI0gWhQOLx6wfz/9k32/wf28v2fOkUSHMD2dgaIaASZAoqFxAT1/6UlSuCQb6iX/19dpQCOidgYDXAgW1oa/gdZRno6METVgI6JTom48MAbAAAn4OxRmrM07gAAAABJRU5ErkJggg==" Selector="&lt;html app='chrome.exe' title='Oferte autovehicule rulate pe AutoScout24' /&gt;" Url="https://www.autoscout24.ro/lst/mercedes-benz/clasa-c-(toate)?atype=C&amp;cy=D&amp;desc=0&amp;fregfrom=2009&amp;fregto=2026&amp;kmfrom=2500&amp;kmto=200000&amp;lat=52.51273&amp;lon=13.44551&amp;powerfrom=1&amp;powerto=800&amp;powertype=kw&amp;pricefrom=1000&amp;priceto=100000&amp;search_id=1pmdpknzcmg&amp;sort=standard&amp;source=detailsearch&amp;ustate=N%2CU&amp;zip=10243%20Berlin&amp;zipr=200" Version="V2">
+      <imageRef attrName="InformativeScreenshot" originalValue="62a68f87f2750bcf10449d7fb36ae40e.jpg" xmlns="">0iW2Wi2shCE2G9U_vGKafTg</imageRef>
+    </TargetApp>
+  </ObjectRepositoryScreenData.Data>
+</ObjectRepositoryScreenData>

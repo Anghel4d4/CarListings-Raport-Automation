@@ -1,0 +1,14 @@
+﻿{
+  "Name": "De acord",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "nxv2eSoRgUGFm7i21yLVaA",
+  "Reference": "VPvsKLWiW0qnDSwvXFJLjw/nxv2eSoRgUGFm7i21yLVaA",
+  "ParentRef": "VPvsKLWiW0qnDSwvXFJLjw/duwmivPVGkKbregTXO0T4w",
+  "Created": "2026-01-14T18:43:38.808007Z",
+  "Updated": "2026-01-14T18:43:38.808007Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.22.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

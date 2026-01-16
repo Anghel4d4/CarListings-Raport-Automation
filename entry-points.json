@@ -1,0 +1,85 @@
+{
+  "$schema": "https://cloud.uipath.com/draft/2024-12/entry-point",
+  "entryPoints": [
+    {
+      "filePath": "Main.xaml",
+      "uniqueId": "78e956a7-03fe-4c95-93c9-78ad0bef9b91",
+      "type": "process",
+      "input": {
+        "type": "object",
+        "properties": {
+          "in_Caroserie": {
+            "type": "string"
+          },
+          "in_Varianta": {
+            "type": "string"
+          },
+          "in_Tara": {
+            "type": "string"
+          },
+          "in_Transmisie": {
+            "type": "string"
+          },
+          "in_Combustibil": {
+            "type": "string"
+          },
+          "in_KmMax": {
+            "type": "string"
+          },
+          "in_KmMin": {
+            "type": "string"
+          },
+          "in_AnMax": {
+            "type": "string"
+          },
+          "in_AnMin": {
+            "type": "string"
+          },
+          "in_PretMax": {
+            "type": "string"
+          },
+          "in_PretMin": {
+            "type": "string"
+          },
+          "in_Model": {
+            "type": "string"
+          },
+          "in_Marca": {
+            "type": "string"
+          },
+          "in_Raza": {
+            "type": "string"
+          },
+          "in_Zip": {
+            "type": "string"
+          },
+          "in_ccMAX": {
+            "type": "string"
+          },
+          "in_ccMIN": {
+            "type": "string"
+          },
+          "in_PutereMax": {
+            "type": "string"
+          },
+          "in_PutereMin": {
+            "type": "string"
+          },
+          "listMarci": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "listModele": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "required": []
+      }
+    }
+  ]
+}

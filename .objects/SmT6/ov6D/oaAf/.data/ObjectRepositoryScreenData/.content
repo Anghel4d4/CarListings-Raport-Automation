@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryScreenData ContentHash="_NhyUC_rDkChPK-GMoOJkA" Reference="VPvsKLWiW0qnDSwvXFJLjw/oaAfasnNn0ipLvHfJ311ZA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:p="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryScreenData.Data>
+    <TargetApp x:Key="TargetApp" Area="-9, -9, 1938, 1158" BrowserType="Chrome" ContentHash="SJ0LmYLDoEWvJh8XYb19Qw" IconBase64="iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAEnQAABJ0Ad5mH3gAAAFVSURBVDhPYzA2Nv5PCWZAFyAV088AIyPj/4aGxv8NDEzAbAwDQBK4MEje2trwv6+Pzv+sTNX/Xp66cEMYjIyN/1tZGf5PTlb7nxCv/j8uTuN/SrLa/7xc5f91tfL/J0+S+r9mlfD/Y0d4/t+/w/b/7Sum/yXFSnCDGUDO8vTU/X/zGvv/d6+Z/r95yQSmP71n/P/1E8P/H18Y/v/4CsHfPkNwR7ssqgEgpz24y/b/+xeIApBGXBhk0Lo1wv9NTKBeMDQ0+e/np/P/4X1WgpphBpw/w/3f3t4AHA5gAwIDtf8/eYjdAJAYyGUgjSAaFAY7twv8d3LURxgQGqL1/+E91v9fPiI0gWhQOLx6wfz/9k32/wf28v2fOkUSHMD2dgaIaASZAoqFxAT1/6UlSuCQb6iX/19dpQCOidgYDXAgW1oa/gdZRno6METVgI6JTom48MAbAAAn4OxRmrM07gAAAABJRU5ErkJggg==" Reference="VPvsKLWiW0qnDSwvXFJLjw/oaAfasnNn0ipLvHfJ311ZA" Selector="&lt;html app='chrome.exe' title='Oferte autovehicule rulate pe AutoScout24' /&gt;" Url="[str_Url]" Version="V2">
+      <TargetApp.Arguments>
+        <p:InArgument x:TypeArguments="x:String" />
+      </TargetApp.Arguments>
+      <TargetApp.WorkingDirectory>
+        <p:InArgument x:TypeArguments="x:String" />
+      </TargetApp.WorkingDirectory>
+      <imageRef attrName="InformativeScreenshot" originalValue="0d77612fefbc620ad6fe7663b99918db.jpg" xmlns="">0_RN2vARVTU2d4RSR1b53EQ</imageRef>
+    </TargetApp>
+    <scg:List x:TypeArguments="ObjectRepositoryVariableData" x:Key="Variables" Capacity="1">
+      <ObjectRepositoryVariableData Name="str_Url" />
+    </scg:List>
+  </ObjectRepositoryScreenData.Data>
+</ObjectRepositoryScreenData>

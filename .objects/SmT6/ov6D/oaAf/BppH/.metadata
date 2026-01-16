@@ -1,0 +1,13 @@
+﻿{
+  "Name": "€ 14.190",
+  "Type": "Element",
+  "Id": "BppH5p8lXkWx5R7D-s-hjw",
+  "Reference": "VPvsKLWiW0qnDSwvXFJLjw/BppH5p8lXkWx5R7D-s-hjw",
+  "ParentRef": "VPvsKLWiW0qnDSwvXFJLjw/oaAfasnNn0ipLvHfJ311ZA",
+  "Created": "2026-01-13T18:27:23.514572Z",
+  "Updated": "2026-01-13T18:27:23.514572Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.22.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

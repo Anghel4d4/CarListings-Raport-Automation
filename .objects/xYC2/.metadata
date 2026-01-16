@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Chrome Căutare autoturism pe mobile.ro – găsește vehicule rapid și simplu",
+  "Type": "App",
+  "Id": "xYC2zeG10ketFCsZo4k-6A",
+  "Reference": "VPvsKLWiW0qnDSwvXFJLjw/xYC2zeG10ketFCsZo4k-6A",
+  "Created": "2026-01-12T21:49:24.9797316Z",
+  "Updated": "2026-01-12T21:49:24.9797316Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.22.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

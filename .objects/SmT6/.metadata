@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Chrome Oferte autovehicule rulate pe AutoScout24",
+  "Type": "App",
+  "Id": "SmT64JfOH0eK3cV0Jsa63w",
+  "Reference": "VPvsKLWiW0qnDSwvXFJLjw/SmT64JfOH0eK3cV0Jsa63w",
+  "Created": "2026-01-13T14:26:57.5347512Z",
+  "Updated": "2026-01-13T14:26:57.5347512Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.22.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

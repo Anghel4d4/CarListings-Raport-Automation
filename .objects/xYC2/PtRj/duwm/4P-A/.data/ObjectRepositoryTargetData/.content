@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="LfjatnvLeEaxeJ9oCTt1pA" Reference="VPvsKLWiW0qnDSwvXFJLjw/4P-AarD5QUOP4WGSfZ3KIA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="mobile.de/ro/vehicule/c%C4%83utare.html" CVScreenId="73153707-3d99-413d-9dce-cf8d3c0721f7" CvType="AnyWordGroup" DesignTimeRectangle="677, 545, 871, 25" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='H1' aaname='0' /&gt;" Guid="1aa0071c-21fd-4141-a5c9-d45c0019f9d3" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Căutare autoturism pe mobile.ro – găsește vehicule rapid și simplu' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="1">
+          <Target CVScreenId="73153707-3d99-413d-9dce-cf8d3c0721f7" CvElementArea="1346, 674, 204, 61" CvTextArea="1396, 696, 131, 17" CvTextArgument="Salvare căutare" CvType="Button" DesignTimeRectangle="1348, 677, 200, 55" ElementType="Button" FuzzySelectorArgument="&lt;webctrl aaname='Salvare căutare' tag='BUTTON' type='button' class='button_Button__KMZFC button_Button--primary__GqPkD button_Button--large__IcbNw' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Salvare căutare' /&gt;" Guid="d4afb1dd-d9d1-4c85-ba45-dd41d70e5c0b" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="3f84b7f6c4150aac1a3f09d2a1d9a6b2.png" xmlns="">0-5bfpnYigUmD2oDnx1ak3w</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>
